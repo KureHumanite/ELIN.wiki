@@ -1,1 +1,1 @@
-Welcome to the ELIN wiki! Visit our site to learn <a href="https://www.kurehumanite.com/Elin/> more. </a>
+Welcome to the ELIN wiki! Visit our [site](http://www.kurehumanite.com/Elin/) to learn More!
